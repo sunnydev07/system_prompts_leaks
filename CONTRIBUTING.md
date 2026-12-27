@@ -12,7 +12,7 @@ Thanks for helping grow this collection! Here's how to contribute.
    - `Perplexity/` — Perplexity models
    - `Misc/` — everything else
 
-2. Create a `.md` file with a descriptive name (e.g. `gpt-5.4-thinking.md`, `gemini-3-flash.md`)
+2. Create a `.md` file with a descriptive name (e.g., `gpt-5.4-thinking.md`, `gemini-3-flash.md`).
 
 3. Paste the raw system prompt as-is. Don't summarize or paraphrase — the full, unedited text is the point.
 
